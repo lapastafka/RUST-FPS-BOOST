@@ -23,7 +23,7 @@ No placebo. No shady injectors. Only clean and tested optimizations.
 1. Completely close Rust
 2. Download the latest release
 3. Extract the archive
-4. Run **`setup.bat`** as Administrator
+4. Run **`setup.exe`** as Administrator
 5. Choose your profile in the menu
 6. Launch Rust
 
