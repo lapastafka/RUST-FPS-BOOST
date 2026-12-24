@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="760" viewBox="0 0 1440 760" role="img" aria-labelledby="title description">
+  <title id="title">Rust FPS Boost: before and after comparison</title>
+  <desc id="description">Illustrative Rust-style FPS comparison: 30 FPS before optimization and up to 120 FPS after, depending on hardware and settings.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#202329"/>
+      <stop offset="1" stop-color="#090a0c"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffb000"/>
+      <stop offset="1" stop-color="#e04400"/>
+    </linearGradient>
+    <linearGradient id="leftScene" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#60656a"/>
+      <stop offset="1" stop-color="#282a2d"/>
+    </linearGradient>
+    <linearGradient id="rightScene" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#55685f"/>
+      <stop offset="1" stop-color="#222b27"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".05" stroke-width="1"/>
+    </pattern>
+    <clipPath id="leftClip"><rect x="72" y="192" width="624" height="416" rx="18"/></clipPath>
+    <clipPath id="rightClip"><rect x="744" y="192" width="624" height="416" rx="18"/></clipPath>
+    <g id="scene">
+      <path d="M0 274L90 198l68 47 78-99 85 105 88-70 75 66 94-92 100 119v154H0z" fill="#151819" opacity=".82"/>
+      <path d="M0 324l108-68 82 46 98-81 100 84 88-51 105 72 87-54 100 61v104H0z" fill="#202522"/>
+      <path d="M0 370l92-34 94 24 101-30 117 43 105-21 102 27 99-41 118 30v76H0z" fill="#303633"/>
+      <path d="M276 416l32-120 25-20 25 20 32 120z" fill="#111315"/>
+      <path d="M320 294v-32l14-11 14 11v32" fill="#111315"/>
+      <rect x="0" y="0" width="700" height="430" fill="url(#grid)"/>
+      <path d="M350 176v76M312 214h76" stroke="#fff" stroke-opacity=".74" stroke-width="2"/>
+      <circle cx="350" cy="214" r="15" fill="none" stroke="#fff" stroke-opacity=".74" stroke-width="2"/>
+    </g>
+  </defs>
+  <rect width="1440" height="760" rx="28" fill="url(#bg)"/>
+  <rect width="1440" height="760" rx="28" fill="url(#grid)"/>
+  <rect width="1440" height="8" rx="4" fill="url(#orange)"/>
+  <text x="720" y="82" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800" text-anchor="middle" letter-spacing="4">RUST FPS BOOST</text>
+  <text x="720" y="126" fill="#aeb3ba" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="3">ПРИМЕР СРАВНЕНИЯ ПРОИЗВОДИТЕЛЬНОСТИ</text>
+
+  <g>
+    <rect x="56" y="168" width="656" height="496" rx="24" fill="#15171a" stroke="#383b40" stroke-width="2"/>
+    <text x="88" y="218" fill="#d6d8db" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="2">ДО ОПТИМИЗАЦИИ</text>
+    <rect x="72" y="236" width="624" height="372" rx="18" fill="url(#leftScene)"/>
+    <g clip-path="url(#leftClip)">
+      <g transform="translate(34 214)"><use href="#scene"/></g>
+      <rect x="72" y="236" width="624" height="372" fill="#45494d" opacity=".24"/>
+      <path d="M72 512h624v96H72z" fill="#111315" opacity=".42"/>
+      <text x="102" y="566" fill="#e8e8e8" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="2">FRAME RATE</text>
+      <text x="102" y="606" fill="#ffb000" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="800">30</text>
+      <text x="181" y="604" fill="#d7d9dc" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">FPS</text>
+      <path d="M494 578h160" stroke="#ffb000" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+      <path d="M494 578l23-18 20 20 22-26 22 19 24-11 24 17 25-16" fill="none" stroke="#ffb000" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <rect x="72" y="236" width="624" height="372" rx="18" fill="none" stroke="#55585d" stroke-width="2"/>
+  </g>
+
+  <g>
+    <rect x="728" y="168" width="656" height="496" rx="24" fill="#15171a" stroke="#6b421f" stroke-width="2"/>
+    <text x="760" y="218" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="2">ПОСЛЕ ОПТИМИЗАЦИИ</text>
+    <rect x="744" y="236" width="624" height="372" rx="18" fill="url(#rightScene)"/>
+    <g clip-path="url(#rightClip)">
+      <g transform="translate(706 214)"><use href="#scene"/></g>
+      <path d="M744 512h624v96H744z" fill="#111315" opacity=".42"/>
+      <text x="774" y="566" fill="#e8e8e8" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="2">FRAME RATE</text>
+      <text x="774" y="606" fill="#ffb000" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="800">120</text>
+      <text x="879" y="604" fill="#d7d9dc" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">FPS</text>
+      <path d="M1166 578h160" stroke="#ffb000" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+      <path d="M1166 578l15-7 15 5 15-9 15 7 15-6 15 5 15-9 15 7 15-5 15 6" fill="none" stroke="#ffb000" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <rect x="744" y="236" width="624" height="372" rx="18" fill="none" stroke="#8f5721" stroke-width="2"/>
+  </g>
+
+  <path d="M690 416h60" stroke="url(#orange)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M738 403l14 13-14 13" fill="none" stroke="#ff8a00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="720" y="708" fill="#999fa7" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle">Иллюстрация. Реальный FPS зависит от железа, разрешения и настроек игры.</text>
+</svg>
