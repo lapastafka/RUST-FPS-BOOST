@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.svg" alt="Rust FPS Boost" width="100%">
+</p>
+
 # 🚀 Rust FPS Boost 🚀
 
 **🔥 Maximum FPS optimization for Rust (Facepunch) without sacrificing PvP visibility 🔥**

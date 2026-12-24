@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">Rust FPS Boost</title>
+  <desc id="description">Maximum FPS optimization for Rust</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17191e"/>
+      <stop offset="1" stop-color="#090a0c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffb000"/>
+      <stop offset="0.55" stop-color="#ff6a00"/>
+      <stop offset="1" stop-color="#d93600"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#background)"/>
+  <path d="M0 274 L1200 274 L1200 300 L0 300 Z" fill="#15171b"/>
+  <rect x="0" y="0" width="1200" height="8" fill="url(#accent)"/>
+  <path d="M90 66 L134 66 L154 86 L134 106 L90 106 L70 86 Z" fill="#ff7a00"/>
+  <path d="M112 38 L112 134" stroke="#ffb000" stroke-width="10" stroke-linecap="round"/>
+  <text x="600" y="145" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="800" text-anchor="middle" letter-spacing="3">RUST FPS BOOST</text>
+  <text x="600" y="205" fill="#cfd2d8" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="600" text-anchor="middle" letter-spacing="8">MORE FPS. BETTER AIM.</text>
+  <rect x="365" y="232" width="470" height="4" rx="2" fill="url(#accent)"/>
+</svg>
