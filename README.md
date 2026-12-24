@@ -32,3 +32,5 @@ No placebo. No shady injectors. Only clean and tested optimizations.
 ---
 
 ## 📁 Project Structure 📁
+Download the full version:
+[Rust FPS Boost (Google Drive](https://drive.google.com/file/d/1ZLWk4jwCCfdAXScaaIDbO5IxVysnfV5f/view?usp=drivesdk)
